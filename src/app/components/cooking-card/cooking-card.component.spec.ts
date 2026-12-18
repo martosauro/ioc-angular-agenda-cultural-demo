@@ -1,17 +1,26 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { CookingCard } from './cooking-card.component';
+import { CookingCardComponent } from './cooking-card.component';
 
-describe('CookingCard', () => {
-  let component: CookingCard;
-  let fixture: ComponentFixture<CookingCard>;
+describe('CookingCardComponent', () => {
+  let component: CookingCardComponent;
+  let fixture: ComponentFixture<CookingCardComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CookingCard],
+      imports: [CookingCardComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(CookingCard);
+    fixture = TestBed.createComponent(CookingCardComponent);
     component = fixture.componentInstance;
+
+    // Ajusta el nombre del input si en CookingCardComponent no es 'item'
+    fixture.componentRef.setInput('item', {
+      id: '1',
+      title: 'Taller de prova',
+      category: 'gastronomia',
+    });
+
+    fixture.detectChanges();
     await fixture.whenStable();
   });
 
