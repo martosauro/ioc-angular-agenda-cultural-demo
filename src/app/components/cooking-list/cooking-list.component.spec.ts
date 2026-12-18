@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { CookingList } from './cooking-list.component';
+import { CookingListComponent } from './cooking-list.component';
 
-describe('CookingList', () => {
-  let component: CookingList;
-  let fixture: ComponentFixture<CookingList>;
+describe('CookingListComponent', () => {
+  let component: CookingListComponent;
+  let fixture: ComponentFixture<CookingListComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CookingList],
+      imports: [CookingListComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(CookingList);
+    fixture = TestBed.createComponent(CookingListComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

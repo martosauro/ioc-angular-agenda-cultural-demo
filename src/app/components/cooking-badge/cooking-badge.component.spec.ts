@@ -1,17 +1,22 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { CookingBadge } from './cooking-badge.component';
+import { CookingBadgeComponent } from './cooking-badge.component';
 
-describe('CookingBadge', () => {
-  let component: CookingBadge;
-  let fixture: ComponentFixture<CookingBadge>;
+describe('CookingBadgeComponent', () => {
+  let component: CookingBadgeComponent;
+  let fixture: ComponentFixture<CookingBadgeComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CookingBadge],
+      imports: [CookingBadgeComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(CookingBadge);
+    fixture = TestBed.createComponent(CookingBadgeComponent);
     component = fixture.componentInstance;
+
+    // Ajusta el nombre del input ('category', 'label', 'type', etc.)
+    fixture.componentRef.setInput('category', 'gastronomia');
+
+    fixture.detectChanges();
     await fixture.whenStable();
   });
 
